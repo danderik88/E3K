@@ -1,5 +1,17 @@
 {
   "active_printer_id": "default",
+  "color_recents": {
+    "filament": [
+      "#1E88E5",
+      "#1A1A1A",
+      "#FFFFFF",
+      "#7F7F7F",
+      "#E53935",
+      "#FF9800",
+      "#FFEB3B",
+      "#43A047"
+    ]
+  },
   "config_version": 36,
   "dark_mode": true,
   "display": {
@@ -16,7 +28,9 @@
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
-    "sleep_sec": 3600
+    "sleep_sec": 3600,
+    "theme": "tokyonight",
+    "time_format": 1
   },
   "gcode_viewer": {
     "tube_sides": 4
@@ -80,8 +94,35 @@
         "hotend": "heater_fan heatbreak_cooling_fan",
         "part": "fan"
       },
+      "filament": {
+        "auto_open_editor": true
+      },
+      "filament_sensors": {
+        "master_enabled": true,
+        "sensors": [
+          {
+            "enabled": true,
+            "klipper_name": "filament_switch_sensor btt_switch_sensor",
+            "role": "runout",
+            "role_user_set": true,
+            "type": "switch"
+          },
+          {
+            "enabled": true,
+            "klipper_name": "filament_motion_sensor btt_motion_sensor",
+            "role": "none",
+            "type": "motion"
+          }
+        ]
+      },
       "hardware": {
-        "expected": [],
+        "expected": [
+          "heater_bed",
+          "extruder",
+          "fan",
+          "heater_fan heatbreak_cooling_fan",
+          "filament_switch_sensor btt_switch_sensor"
+        ],
         "last_snapshot": {
           "fans": [
             "heater_fan heatbreak_cooling_fan",
@@ -101,7 +142,7 @@
             "temperature_sensor pi_temp",
             "temperature_sensor mcu_temp"
           ],
-          "timestamp": "2026-12-06T09:56:46Z"
+          "timestamp": "2026-12-06T10:14:36Z"
         },
         "optional": []
       },
@@ -163,7 +204,7 @@
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.0.180",
-      "moonraker_port": 80,
+      "moonraker_port": 7125,
       "motion": {
         "bed_map_clearance": 5,
         "coarse_inner": 1.0,
@@ -177,17 +218,124 @@
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
       },
+      "panel_widgets": {
+        "home": {
+          "default": {
+            "hash": "15ad4cd8cb957f2b",
+            "signature": "medium|12|8|||ams_is_tool_changer=0,ams_slot_count=0,filament_sensor_count=2,led_controllable=1|table=1"
+          },
+          "grid": "12x8",
+          "main_page_index": 0,
+          "next_page_id": 1,
+          "pages": [
+            {
+              "id": "main",
+              "widgets": [
+                {
+                  "col": 0,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "printer_image",
+                  "row": 0,
+                  "rowspan": 4
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "temperature",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 8,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "fan_stack",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 10,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "notifications",
+                  "row": 0,
+                  "rowspan": 2
+                },
+                {
+                  "col": 0,
+                  "colspan": 8,
+                  "config": {
+                    "layout_style": "detailed"
+                  },
+                  "enabled": true,
+                  "id": "print_status",
+                  "row": 4,
+                  "rowspan": 4
+                },
+                {
+                  "col": 8,
+                  "colspan": 4,
+                  "enabled": true,
+                  "id": "temp_graph",
+                  "row": 2,
+                  "rowspan": 6
+                },
+                {
+                  "col": 6,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "filament",
+                  "row": 2,
+                  "rowspan": 2
+                },
+                {
+                  "col": 4,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "led",
+                  "row": 2,
+                  "rowspan": 2
+                },
+                {
+                  "col": -1,
+                  "colspan": 8,
+                  "enabled": false,
+                  "id": "tips",
+                  "row": -1,
+                  "rowspan": 4
+                },
+                {
+                  "col": 6,
+                  "colspan": 2,
+                  "enabled": true,
+                  "id": "bed_temperature",
+                  "row": 0,
+                  "rowspan": 2
+                }
+              ]
+            }
+          ]
+        }
+      },
       "printer_name": "E3K",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
       },
-      "type": "Creality Ender 3"
+      "type": "Creality Ender 3",
+      "wizard_completed": true
     },
     "show_printer_switcher": false
   },
   "telemetry_enabled": false,
   "theme": {
     "preset": 0
-  }
+  },
+  "tour": {
+    "completed": true,
+    "last_seen_version": 2
+  },
+  "wizard_completed": true
 }
