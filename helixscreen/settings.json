@@ -29,7 +29,7 @@
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
     "sleep_sec": 3600,
-    "theme": "tokyonight",
+    "theme": "ayu",
     "time_format": 1
   },
   "gcode_viewer": {
