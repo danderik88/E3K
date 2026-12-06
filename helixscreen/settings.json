@@ -10,7 +10,7 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "egl/4c/100bm/800x480/32bpp",
-      "frame_ms": 26.275306,
+      "frame_ms": 31.9684,
       "passed": false,
       "version": "1.1.2 (c778a89)"
     },
@@ -101,7 +101,7 @@
             "temperature_sensor pi_temp",
             "temperature_sensor mcu_temp"
           ],
-          "timestamp": "2026-12-06T09:12:41Z"
+          "timestamp": "2026-12-06T09:56:46Z"
         },
         "optional": []
       },
@@ -109,6 +109,7 @@
         "bed": "heater_bed",
         "hotend": "extruder"
       },
+      "hostname": "klipper",
       "leds": {
         "auto_paired_bases": [
           "LIGHT"
@@ -161,8 +162,8 @@
         "total_h": 0.0
       },
       "moonraker_api_key": false,
-      "moonraker_host": "127.0.0.1",
-      "moonraker_port": 7125,
+      "moonraker_host": "192.168.0.180",
+      "moonraker_port": 80,
       "motion": {
         "bed_map_clearance": 5,
         "coarse_inner": 1.0,
@@ -176,10 +177,12 @@
         "turbo_inner": 10.0,
         "turbo_outer": 50.0
       },
+      "printer_name": "E3K",
       "temp_sensors": {
         "bed": "heater_bed",
         "hotend": "extruder"
-      }
+      },
+      "type": "Creality Ender 3"
     },
     "show_printer_switcher": false
   },
