@@ -25,14 +25,14 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "egl/4c/100bm/800x480/32bpp",
-      "frame_ms": 11.722133,
+      "frame_ms": 16.771695,
       "passed": false,
-      "version": "1.1.3 (51228a1)"
+      "version": "1.1.4 (fc308b7)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
     "sleep_sec": 3600,
-    "theme": "ayu",
+    "theme": "dracula",
     "time_format": 1
   },
   "gcode_viewer": {
@@ -147,7 +147,7 @@
             "temperature_sensor pi_temp",
             "temperature_sensor mcu_temp"
           ],
-          "timestamp": "2026-12-16T00:06:59Z"
+          "timestamp": "2026-12-16T09:20:03Z"
         },
         "optional": []
       },
